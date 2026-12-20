@@ -73,4 +73,4 @@ url={https://openreview.net/forum?id=SAbQLqf8XL}
 
 The code is based on [PRASE](https://github.com/qizhyuan/PRASE-Python), [Dual-AMN](https://github.com/MaoXinn/Dual-AMN), and [LightEA](https://github.com/MaoXinn/LightEA), the dataset is from [OpenEA benchmark](https://github.com/nju-websoft/OpenEA).
 
-This project is licensed under the GNU General Public License v3.0 ([LICENSE](LICENSE.txt)).
+This project is licensed under the MIT + NO CLAUDE License, MITNC-1.0 ([LICENSE](LICENSE)).
